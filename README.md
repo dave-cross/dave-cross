@@ -20,11 +20,11 @@ I care about clean architecture, accessible and performant UIs, solid tests, and
 
 ### 🧰 Tech I work with
 
-**Languages:** TypeScript · JavaScript · PHP · Python
-**Front end:** React · Next.js · Vue · Astro · Web Components · Storybook
-**Back end & data:** Node.js · Express · NestJS · GraphQL · REST · PostgreSQL · MySQL · MongoDB · Firebase
-**Testing:** Jest · Vitest · Cypress · Playwright
-**Tooling & infrastructure:** Docker · GitHub Actions · Jenkins · AWS · Netlify · Vite · Claude · GitHub Copilot
+**Languages:** TypeScript · JavaScript · PHP · Python  
+**Front end:** React · Next.js · Vue · Astro · Web Components · Storybook  
+**Back end & data:** Node.js · Express · NestJS · GraphQL · REST · PostgreSQL · MySQL · MongoDB · Firebase  
+**Testing:** Jest · Vitest · Cypress · Playwright  
+**Tooling & infrastructure:** Docker · GitHub Actions · Jenkins · AWS · Netlify · Vite · Claude · GitHub Copilot  
 
 ### 🌱 Currently
 
